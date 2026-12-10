@@ -145,7 +145,7 @@ nav a{display:block;margin:0;padding:12px 0;border-bottom:1px solid var(--line)}
 .how ol,.fw{grid-template-columns:1fr}
 .cal{grid-template-columns:repeat(4,1fr)}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.bl{opacity:.9}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 .sub .hg{min-height:0;padding-top:130px;padding-bottom:88px}
 .tile .cap,.panel .cap{color:#fff}
 .panel [data-radar]{max-width:440px;width:100%;margin:0 auto}
